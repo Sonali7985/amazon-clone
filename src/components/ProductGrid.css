@@ -1,0 +1,83 @@
+/* Product Grid Styling */
+.product-grid-container {
+  background: white;
+  padding: 20px 15px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.grid-title {
+  font-size: 24px;
+  margin: 0 0 20px 0;
+  color: #0a1931;
+  font-weight: bold;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+/* Responsive Grid Layout */
+@media (max-width: 1400px) {
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .product-grid-container {
+    padding: 15px 10px;
+  }
+
+  .grid-title {
+    font-size: 20px;
+    margin: 0 0 15px 0;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-grid-container {
+    padding: 12px 8px;
+  }
+
+  .grid-title {
+    font-size: 18px;
+    margin: 0 0 12px 0;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-grid-container {
+    padding: 10px 6px;
+  }
+
+  .grid-title {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+}
+
+@media (max-width: 320px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

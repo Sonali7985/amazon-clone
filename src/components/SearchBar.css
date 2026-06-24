@@ -1,0 +1,154 @@
+/* Search Bar Styling */
+.search-bar-container {
+  background-color: white;
+  padding: 20px 15px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+}
+
+.search-input-group {
+  display: flex;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.search-category {
+  border: none;
+  padding: 12px 10px;
+  background-color: #f5f5f5;
+  border-right: 1px solid #ddd;
+  font-size: 12px;
+  cursor: pointer;
+  min-width: 100px;
+  transition: background-color 0.2s;
+}
+
+.search-category:hover {
+  background-color: #ebebeb;
+}
+
+.search-category:focus {
+  outline: none;
+  background-color: #e8e8e8;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 12px 15px;
+  font-size: 14px;
+  outline: none;
+  background-color: white;
+}
+
+.search-input::placeholder {
+  color: #a8a8a8;
+}
+
+.search-input:focus {
+  background-color: #fafafa;
+}
+
+.search-btn {
+  background-color: #FF9900;
+  color: black;
+  border: none;
+  padding: 12px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.search-btn:hover {
+  background-color: #e58900;
+}
+
+.search-btn:active {
+  transform: scale(0.98);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .search-bar-container {
+    padding: 15px 10px;
+  }
+
+  .search-input-group {
+    max-width: 500px;
+  }
+
+  .search-category {
+    min-width: 80px;
+    font-size: 11px;
+  }
+
+  .search-input {
+    font-size: 13px;
+  }
+
+  .search-btn {
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-bar-container {
+    padding: 12px 8px;
+  }
+
+  .search-input-group {
+    max-width: 100%;
+  }
+
+  .search-category {
+    min-width: 70px;
+    padding: 10px 5px;
+    font-size: 10px;
+  }
+
+  .search-input {
+    padding: 10px 10px;
+    font-size: 12px;
+  }
+
+  .search-btn {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar-container {
+    padding: 10px 4px;
+  }
+
+  .search-input-group {
+    max-width: 100%;
+  }
+
+  .search-category {
+    min-width: 60px;
+    padding: 8px 4px;
+    font-size: 9px;
+  }
+
+  .search-input {
+    padding: 8px 8px;
+    font-size: 11px;
+  }
+
+  .search-btn {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
